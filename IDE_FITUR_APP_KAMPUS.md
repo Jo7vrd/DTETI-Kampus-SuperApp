@@ -29,9 +29,11 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
 
 ### B. Navigasi & Informasi Kampus 🗺️
-<!-- START MENAMBAHKAN DI SINI -->
-
-<!-- BERHENTI MENAMBAHKAN DI SINI -->
+* **Nama Fitur:** Smart DTETI Peeps
+* **Deskripsi Singkat:** Asisten berbasis AI yang dapat menjawab pertanyaan seputar kampus secara real-time, mulai dari jadwal kuliah, info ruangan, hingga prosedur administrasi, langsung dari dalam SuperApp.
+* **Target Pengguna Utama:** Mahasiswa S1, S2, dan S3 DTETI
+* **Value Proposition:** Mempercepat akses informasi kampus tanpa perlu mencari manual ke berbagai sumber atau bertanya ke staf, sehingga menghemat waktu dan mengurangi kebingungan mahasiswa baru maupun lama.
+* **Diajukan oleh:** 515661
 
 ### C. Kehidupan Sosial & Komunitas Mahasiswa 🤝
 <!-- START MENAMBAHKAN DI SINI -->
@@ -47,3 +49,5 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 <!-- START MENAMBAHKAN DI SINI -->
 
 <!-- BERHENTI MENAMBAHKAN DI SINI -->
+
+
